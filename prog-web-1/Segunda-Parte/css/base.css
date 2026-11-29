@@ -35,6 +35,7 @@ main {
     letter-spacing: -0.01em;
     color: var(--fg-primary);
     margin-bottom: var(--space-5);
+    margin-top: var(--space-5);
     padding-bottom: var(--space-3);
     border-bottom: var(--border-width) solid var(--border-default);
     position: relative;
