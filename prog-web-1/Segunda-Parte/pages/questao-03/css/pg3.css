@@ -1,0 +1,181 @@
+/* ========================================
+   QUESTÃO 03 - Ajustes finos (ASCII Theme)
+   Herda tokens do base.css (que importa tokens.css global)
+   ======================================== */
+
+main {
+    background-color: var(--bg-elevated);
+    padding: var(--space-6);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-2);
+    border: var(--border-width) solid var(--border-default);
+    border-top: 3px solid var(--purple-500);
+    overflow: hidden;
+    min-height: 400px;
+
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    position: relative;
+}
+
+main::before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -1px;
+    right: -1px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--purple-500), var(--purple-300));
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+
+.page-header,
+.site-footer {
+    background-color: var(--bg-elevated);
+    padding: var(--space-5);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-1);
+    margin-bottom: var(--space-5);
+    border: var(--border-width) solid var(--border-default);
+    border-top: 3px solid var(--purple-500);
+    position: relative;
+}
+
+.page-header::before,
+.site-footer::before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -1px;
+    right: -1px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--purple-500), var(--purple-300));
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+}
+
+.page-header {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+}
+
+.page-header h1 {
+    font-family: var(--font-mono);
+    color: var(--fg-primary);
+    margin-bottom: var(--space-2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--purple-400), var(--purple-300));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.page-header p {
+    color: var(--purple-400);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-medium);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-2) var(--space-4);
+    background: linear-gradient(135deg, var(--purple-500), var(--purple-700));
+    color: var(--fg-primary);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: var(--font-mono);
+    font-weight: var(--weight-semibold);
+    border-radius: var(--radius-md);
+    margin: var(--space-2);
+    width: 15vw;
+    height: 5vh;
+    transition: all var(--ease-fast);
+    border: var(--border-width) solid var(--purple-500);
+    box-shadow: 0 0 16px var(--glow-purple);
+}
+
+.botao:hover {
+    width: 15.5vw;
+    height: 5.5vh;
+    background: linear-gradient(135deg, var(--purple-400), var(--purple-500));
+    border-color: var(--purple-400);
+    box-shadow: 0 0 24px var(--glow-purple-strong);
+    color: var(--fg-primary);
+    text-decoration: none;
+}
+
+.botao:focus-visible {
+    outline: 2px solid var(--purple-500);
+    outline-offset: 2px;
+}
+
+main .botao {
+    height: 10vh;
+    width: 15vw;
+    border-radius: var(--radius-lg);
+}
+
+main .botao:hover {
+    height: 15vh;
+    width: 20vw;
+    background: linear-gradient(135deg, var(--purple-400), var(--purple-500));
+    border-color: var(--purple-400);
+    box-shadow: 0 0 24px var(--glow-purple-strong);
+}
+
+.site-footer {
+    margin-top: var(--space-5);
+    margin-bottom: 0;
+    text-align: center;
+    color: var(--fg-muted);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .botao {
+        width: auto;
+        height: auto;
+        padding: var(--space-3) var(--space-5);
+    }
+
+    .botao:hover {
+        width: auto;
+        height: auto;
+    }
+
+    main .botao {
+        width: auto;
+        height: auto;
+        padding: var(--space-3) var(--space-5);
+    }
+
+    main .botao:hover {
+        width: auto;
+        height: auto;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .botao {
+        transition: none;
+    }
+
+    main .botao {
+        transition: none;
+    }
+}

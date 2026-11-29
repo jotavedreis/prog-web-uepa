@@ -1,0 +1,247 @@
+/* ========================================
+   STYLE.CSS - Página principal Segunda-Parte (ASCII Theme)
+   Apenas o que é ESPECÍFICO desta página
+   Herda de base.css (que importa tokens.css + components.css)
+   ======================================== */
+
+/* Page Header - already handled by nav.css .page-header */
+/* Breadcrumb - already handled by nav.css .breadcrumb */
+
+/* Main content area adjustments */
+main {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--space-6) var(--space-5) var(--space-10);
+}
+
+/* Section specific styles */
+.secao {
+    /* Uses .content-block from components.css via base.css */
+}
+
+.secao h2 {
+    font-family: var(--font-mono);
+    font-size: var(--text-2xl);
+    font-weight: var(--weight-bold);
+    letter-spacing: -0.01em;
+    color: var(--fg-primary);
+    margin-bottom: var(--space-5);
+    padding-bottom: var(--space-3);
+    border-bottom: var(--border-width) solid var(--border-default);
+    position: relative;
+}
+
+.secao h2::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--purple-500), var(--purple-300));
+    border-radius: var(--radius-full);
+}
+
+/* Article cards */
+.artigo {
+    /* Inherits from .content-block */
+}
+
+.artigo > h3 {
+    font-family: var(--font-mono);
+    font-size: var(--text-lg);
+    font-weight: var(--weight-bold);
+    margin-bottom: var(--space-3);
+    color: var(--purple-400);
+}
+
+.artigo > p {
+    color: var(--fg-secondary);
+    margin-bottom: var(--space-3);
+    line-height: var(--leading-relaxed);
+}
+
+.artigo > p:last-child {
+    margin-bottom: 0;
+}
+
+/* Quick links for exercise pages - using shared component */
+.quick-links {
+    margin-top: var(--space-4);
+    /* Inherits from .quick-links in components.css */
+}
+
+.quick-links-header {
+    margin-bottom: var(--space-5);
+}
+
+.quick-links-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+}
+
+.quick-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-5);
+    background: var(--bg-hover);
+    border: var(--border-width) solid var(--border-default);
+    border-radius: var(--radius-md);
+    color: var(--fg-primary);
+    font-family: var(--font-mono);
+    font-weight: var(--weight-medium);
+    font-size: var(--text-sm);
+    text-decoration: none;
+    transition: all var(--ease-fast);
+    position: relative;
+    overflow: hidden;
+}
+
+.quick-link::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--purple-500), var(--purple-700));
+    opacity: 0;
+    transition: opacity var(--ease);
+    z-index: -1;
+}
+
+.quick-link:hover {
+    background: transparent;
+    border-color: var(--purple-500);
+    color: var(--fg-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px var(--glow-purple);
+    text-decoration: none;
+}
+
+.quick-link:hover::before {
+    opacity: 1;
+}
+
+.quick-link:focus-visible {
+    outline: 2px solid var(--purple-500);
+    outline-offset: 2px;
+}
+
+.quick-link-number {
+    color: var(--purple-400);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-bold);
+}
+
+/* Interactive images - ASCII style */
+.imagem-int {
+    display: block;
+    border-radius: var(--radius-md);
+    transition: transform var(--ease), box-shadow var(--ease), border-color var(--ease);
+    cursor: pointer;
+    max-width: 100%;
+    height: auto;
+    border: var(--border-width) solid var(--border-default);
+}
+
+.imagem-int:hover {
+    transform: scale(1.01);
+    box-shadow: var(--shadow-3);
+    border-color: var(--border-accent);
+}
+
+.imagem-int--redonda {
+    border-radius: var(--radius-full);
+    border: 3px solid var(--purple-500);
+    box-shadow: 0 0 24px var(--glow-purple);
+}
+
+.imagem-int--redonda:hover {
+    box-shadow: 0 0 32px var(--glow-purple-strong);
+    border-color: var(--purple-400);
+}
+
+.imagem-int--sutil:hover {
+    transform: scale(1.005);
+}
+
+/* Utilities */
+.bold {
+    font-weight: var(--weight-bold);
+    color: var(--fg-primary);
+    text-decoration: none;
+}
+
+.bold:hover {
+    color: var(--purple-400);
+    text-decoration: underline;
+}
+
+p > a {
+    color: var(--purple-400);
+    font-weight: var(--weight-medium);
+}
+
+p > a:hover {
+    color: var(--purple-300);
+}
+
+.link-normal {
+    font-weight: var(--weight-normal);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    main {
+        padding: var(--space-4);
+    }
+
+    .secao h2 {
+        font-size: var(--text-xl);
+    }
+
+    .artigo {
+        padding: var(--space-4);
+    }
+
+    .quick-links {
+        padding: var(--space-4);
+    }
+
+    .quick-links-list {
+        flex-direction: column;
+    }
+
+    .quick-link {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .breadcrumb {
+        gap: var(--space-1);
+        font-size: var(--text-xs);
+    }
+
+    .breadcrumb-separator {
+        display: none;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .imagem-int,
+    .imagem-int--redonda,
+    .imagem-int--sutil {
+        transition: none;
+    }
+
+    .quick-link {
+        transition: none;
+    }
+
+    .quick-link::before {
+        transition: none;
+    }
+}

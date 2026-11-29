@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questão 02 - Dimensionamento, Bordas, Float e Seletores | Exercícios JS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../../style/tokens.css">
+    <link rel="stylesheet" href="../../../../style/nav.css">
+    <link rel="stylesheet" href="../../../../style/components.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="css/pg2.css">
+    <link rel="icon" type="image/x-icon" href="../../public/favicon/favicon.ico">
+    <link rel="apple-touch-icon" href="../../public/favicon/apple-touch-icon.png">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <!-- Shared Navigation -->
+    <nav class="nav" role="navigation" aria-label="Navegação principal">
+        <div class="nav-inner">
+            <a class="nav-brand" href="../../../../index.html" aria-label="Voltar ao Hub Principal">
+                <span class="nav-brand-icon" aria-hidden="true">◄</span>
+                <span>Hub</span>
+            </a>
+
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Alternar menu de navegação">
+                <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+
+            <div class="nav-panel" id="nav-panel" role="navigation">
+                <ul class="nav-panel-list">
+                    <li><a class="nav-panel-link" href="../../../index.html">Perfil</a></li>
+                    <li><a class="nav-panel-link" href="../../../pages/portifolio.html">Portfólio</a></li>
+                    <li><a class="nav-panel-link" href="../../../pages/experiencia.html">Experiência</a></li>
+                    <li><a class="nav-panel-link" href="../../../pages/contato.html">Contato</a></li>
+                    <li><a class="nav-panel-link nav-panel-link-highlight" href="../../index.html" aria-current="page">Exercícios JS</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header with Breadcrumb -->
+    <header class="page-header" role="banner">
+        <div class="page-header-content">
+            <nav class="breadcrumb" aria-label="Navegação estrutural">
+                <a class="breadcrumb-link" href="../../../../index.html">Hub</a>
+                <span class="breadcrumb-separator" aria-hidden="true">/</span>
+                <a class="breadcrumb-link" href="../../../index.html">Prog. Web I</a>
+                <span class="breadcrumb-separator" aria-hidden="true">/</span>
+                <a class="breadcrumb-link" href="../../index.html">Exercícios JS</a>
+                <span class="breadcrumb-separator" aria-hidden="true">/</span>
+                <span class="breadcrumb-current" aria-current="page">Questão 02</span>
+            </nav>
+            <h1 class="page-header-title">Questão 02</h1>
+            <p class="page-header-subtitle">Dimensionamento, bordas, float e seletores CSS</p>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <section class="content-block" style="margin-bottom: var(--space-6);">
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-4);">
+                <div>
+                    <p style="color: var(--muted); margin: 0; font-size: var(--text-sm);">Demonstração de dimensionamento, bordas, float: left e seletores CSS por ID e classe</p>
+                </div>
+                <button type="button" onclick="history.back()" class="btn btn-secondary">Voltar aos exercícios</button>
+            </div>
+
+            <div id="caixa-01" class="caixa-flutuante">Caixa 01</div>
+            <div id="caixa-02" class="caixa-flutuante">Caixa 02</div>
+            <div id="caixa-03" class="caixa-flutuante">Caixa 03</div>
+            <div id="caixa-04" class="caixa-flutuante">Caixa 04</div>
+            <div id="caixa-05" class="caixa-flutuante">Caixa 05</div>
+            <div id="caixa-06" class="caixa-flutuante">Caixa 06</div>
+            <div id="caixa-07" class="caixa-flutuante">Caixa 07</div>
+            <div id="caixa-08" class="caixa-flutuante">Caixa 08</div>
+            <div id="caixa-09" class="caixa-flutuante">Caixa 09</div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <p>Exercício de Programação Web I - Questão 02</p>
+            <div class="footer-links">
+                <a href="../../../../index.html" class="footer-link">Hub Principal</a>
+                <a href="../../../index.html" class="footer-link">Prog. Web I</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile nav toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navPanel = document.querySelector('.nav-panel');
+
+        if (navToggle && navPanel) {
+            navToggle.addEventListener('click', () => {
+                const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+                navToggle.setAttribute('aria-expanded', !expanded);
+                navPanel.classList.toggle('open');
+            });
+
+            navPanel.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navPanel.classList.remove('open');
+                });
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && navPanel.classList.contains('open')) {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navPanel.classList.remove('open');
+                    navToggle.focus();
+                }
+            });
+        }
+    </script>
+</body>
+</html>

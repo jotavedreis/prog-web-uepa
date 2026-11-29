@@ -1,0 +1,203 @@
+/* ========================================
+   BASE.CSS - Wrapper fino para Segunda-Parte (ASCII Theme)
+   Importa tokens globais e adiciona apenas overrides locais
+   ======================================== */
+
+/* Importa tokens e componentes compartilhados */
+@import url('../../../../style/tokens.css');
+@import url('../../../../style/components.css');
+
+/* ========================================
+   OVERRIDES LOCAIS - Segunda-Parte
+   ======================================== */
+
+/* Page-specific adjustments */
+body {
+    background: var(--bg-base);
+    min-height: 100vh;
+}
+
+/* Adjust main padding for this page's layout */
+main {
+    padding-top: var(--space-6);
+    padding-bottom: var(--space-10);
+}
+
+/* Section spacing - ASCII style */
+.secao {
+    margin-bottom: var(--space-10);
+}
+
+.secao h2 {
+    font-family: var(--font-mono);
+    font-size: var(--text-2xl);
+    font-weight: var(--weight-bold);
+    letter-spacing: -0.01em;
+    color: var(--fg-primary);
+    margin-bottom: var(--space-5);
+    padding-bottom: var(--space-3);
+    border-bottom: var(--border-width) solid var(--border-default);
+    position: relative;
+}
+
+.secao h2::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 60px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--purple-500), var(--purple-300));
+    border-radius: var(--radius-full);
+}
+
+/* Article cards - using shared .content-block */
+.artigo {
+    /* Inherits from .content-block in components.css */
+}
+
+.artigo > h3 {
+    font-family: var(--font-mono);
+    font-size: var(--text-lg);
+    font-weight: var(--weight-bold);
+    margin-bottom: var(--space-3);
+    color: var(--purple-400);
+}
+
+.artigo > p {
+    color: var(--fg-secondary);
+    margin-bottom: var(--space-3);
+    line-height: var(--leading-relaxed);
+}
+
+.artigo > p:last-child {
+    margin-bottom: 0;
+}
+
+/* Utilities */
+.bold {
+    font-weight: var(--weight-bold);
+    color: var(--fg-primary);
+    text-decoration: none;
+}
+
+.bold:hover {
+    color: var(--purple-400);
+    text-decoration: underline;
+}
+
+p > a {
+    color: var(--purple-400);
+    font-weight: var(--weight-medium);
+}
+
+p > a:hover {
+    color: var(--purple-300);
+}
+
+.link-normal {
+    font-weight: var(--weight-normal);
+}
+
+/* Interactive images - ASCII style */
+.imagem-int {
+    display: block;
+    border-radius: var(--radius-md);
+    transition: transform var(--ease), box-shadow var(--ease), border-color var(--ease);
+    cursor: pointer;
+    border: var(--border-width) solid var(--border-default);
+}
+
+.imagem-int:hover {
+    transform: scale(1.01);
+    box-shadow: var(--shadow-3);
+    border-color: var(--border-accent);
+}
+
+.imagem-int--redonda {
+    border-radius: var(--radius-full);
+    border: 3px solid var(--purple-500);
+    box-shadow: 0 0 24px var(--glow-purple);
+}
+
+.imagem-int--redonda:hover {
+    box-shadow: 0 0 32px var(--glow-purple-strong);
+    border-color: var(--purple-400);
+}
+
+.imagem-int--sutil:hover {
+    transform: scale(1.005);
+}
+
+/* Footer - ASCII style */
+[role="contentinfo"] {
+    text-align: center;
+    padding: var(--space-6);
+    background: var(--bg-base);
+    border-top: var(--border-width) solid var(--border-default);
+    color: var(--fg-muted);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+footer {
+    background: var(--bg-base);
+    border-top: var(--border-width) solid var(--border-default);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .page-header {
+        padding: var(--space-6) 0 var(--space-4);
+    }
+
+    .page-header-title {
+        font-size: var(--text-3xl);
+    }
+
+    .page-header-subtitle {
+        font-size: var(--text-base);
+    }
+
+    .secao h2 {
+        font-size: var(--text-xl);
+    }
+
+    .artigo {
+        padding: var(--space-4);
+    }
+
+    .quick-links-list {
+        flex-direction: column;
+    }
+
+    .quick-link {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .breadcrumb {
+        gap: var(--space-1);
+        font-size: var(--text-xs);
+    }
+
+    .breadcrumb-separator {
+        display: none;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .imagem-int,
+    .imagem-int--redonda,
+    .imagem-int--sutil {
+        transition: none;
+    }
+
+    .quick-link {
+        transition: none;
+    }
+}

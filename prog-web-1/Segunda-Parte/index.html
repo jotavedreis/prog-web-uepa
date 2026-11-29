@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios JS | Prog. Web I</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../style/tokens.css">
+    <link rel="stylesheet" href="../../../style/nav.css">
+    <link rel="stylesheet" href="../../../style/components.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/x-icon" href="../../../public/favicon/favicon.ico">
+    <link rel="apple-touch-icon" href="../../../public/favicon/apple-touch-icon.png">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <!-- Shared Navigation -->
+    <nav class="nav" role="navigation" aria-label="Navegação principal">
+        <div class="nav-inner">
+            <a class="nav-brand" href="../../../index.html" aria-label="Voltar ao Hub Principal">
+                <span class="nav-brand-icon" aria-hidden="true">◄</span>
+                <span>Hub</span>
+            </a>
+
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Alternar menu de navegação">
+                <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+
+            <div class="nav-panel" id="nav-panel" role="navigation">
+                <ul class="nav-panel-list">
+                    <li><a class="nav-panel-link" href="../../index.html">Perfil</a></li>
+                    <li><a class="nav-panel-link" href="../../pages/portifolio.html">Portfólio</a></li>
+                    <li><a class="nav-panel-link" href="../../pages/experiencia.html">Experiência</a></li>
+                    <li><a class="nav-panel-link" href="../../pages/contato.html">Contato</a></li>
+                    <li><a class="nav-panel-link nav-panel-link-highlight" href="index.html" aria-current="page">Exercícios JS</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header with Breadcrumb -->
+    <header class="page-header" role="banner">
+        <div class="page-header-content">
+            <nav class="breadcrumb" aria-label="Navegação estrutural">
+                <a class="breadcrumb-link" href="../../../index.html">Hub</a>
+                <span class="breadcrumb-separator" aria-hidden="true">/</span>
+                <a class="breadcrumb-link" href="../../index.html">Prog. Web I</a>
+                <span class="breadcrumb-separator" aria-hidden="true">/</span>
+                <span class="breadcrumb-current" aria-current="page">Exercícios JS</span>
+            </nav>
+            <h1 class="page-header-title">Exercícios JS</h1>
+            <p class="page-header-subtitle">Práticas e experimentos em JavaScript desenvolvidos durante a disciplina</p>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <section id="inicio" class="secao content-block">
+            <h2>Início</h2>
+            <article class="artigo">
+                <p>Bem-vindo aos exercícios de JavaScript! Aqui você encontrará práticas e experimentos desenvolvidos durante a disciplina de Programação Web I.</p>
+            </article>
+        </section>
+
+        <section id="artigos" class="secao">
+            <h2>Artigos Recentes</h2>
+
+            <article class="artigo content-block">
+                <h3>Token do Fortnite realmente Existe?</h3>
+                <p>Alguns cientistas ainda estão procurando evidências que indiquem a veracidade desse assunto, entretanto, ainda não há nada confirmado.</p>
+                <p>Logo abaixo uma foto de como esse artefato pode se parecer:</p>
+                <picture>
+                    <source
+                        srcset="public/images/Fortnite-revela-que-tan-dificil-es-conseguir-el-token-pirata-y-sus-premios-832747787.jpg"
+                        type="image/webp"
+                        media="(min-width: 768px)"
+                    />
+                    <img
+                        src="public/images/Fortnite-revela-que-tan-dificil-es-conseguir-el-token-pirata-y-sus-premios-832747787.jpg"
+                        alt="Imagem ilustrativa do token do Fortnite"
+                        loading="lazy"
+                        decoding="async"
+                        class="imagem-int"
+                    />
+                </picture>
+            </article>
+
+            <article class="artigo content-block">
+                <h3>Cidades Inteligentes e Vigilância Algorítmica: Riscos Sociotécnicos da Monitorização Urbana por IA e IoT</h3>
+                <p>Proteger dados pessoais e corporativos nunca foi tão importante quanto no cenário atual de ameaças cibernéticas constantes.</p>
+            </article>
+
+            <article class="artigo content-block">
+                <h3>Importância de se Exercitar</h3>
+                <p>Todos os dias milhares de pessoas reclamam de problemas de saúde. Se exercitar é importante.</p>
+            </article>
+        </section>
+
+        <section id="tendencias" class="secao">
+            <h2>Tendências Emergentes</h2>
+
+            <article class="artigo content-block">
+                <h3>Computação Quântica</h3>
+                <p>A computação quântica promete resolver problemas complexos que computadores clássicos levariam milênios para processar.</p>
+                <p>Empresas e governos investem pesadamente nessa tecnologia que pode revolucionar criptografia e descoberta de fármacos.</p>
+            </article>
+
+            <article class="artigo content-block">
+                <h3>Internet das Coisas Industrial</h3>
+                <p>A IoT conecta máquinas, sensores e sistemas, permitindo manutenção preditiva e otimização de processos fabris em tempo real.</p>
+                <p>Fábricas inteligentes reduzem desperdícios e aumentam a eficiência operacional significativamente.</p>
+            </article>
+
+            <article class="artigo content-block">
+                <h3>Realidade Estendida no Trabalho</h3>
+                <p>Realidade virtual, aumentada e mista estão transformando treinamentos, colaboração remota e design de produtos.</p>
+                <p>Equipes distribuídas podem trabalhar juntas em ambientes 3D imersivos como se estivessem no mesmo local.</p>
+            </article>
+        </section>
+
+        <section id="ferramentas" class="secao">
+            <h2>Ferramentas e Linguagens</h2>
+
+            <article class="artigo content-block">
+                <h3>Ferramentas Usadas</h3>
+                <p><a href="https://zed.dev/" target="_blank" rel="noopener noreferrer" class="bold">Zed:</a> Editor de código usado. Editor de código <a href="https://opensource.org/education/what-is-open-source" target="_blank" rel="noopener noreferrer">Open–Source</a> totalmente gratuito e feito em <a href="https://rust-lang.org/" target="_blank" rel="noopener noreferrer">Rust</a>.</p>
+
+                <p><span class="bold">Claude-Code:</span> Inteligência Artificial usada como auxiliar.</p>
+
+                <h3>Linguagens</h3>
+                <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer" class="bold">HTML:</a> Não exatamente uma linguagem de programação, mas sim de marcação. Usada para criar o conteúdo das páginas.</p>
+
+                <p><a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank" rel="noopener noreferrer" class="bold">CSS:</a> Usada para criar o Estilo (Visual) das páginas.</p>
+
+                <p><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" class="bold">JS:</a> Usado para as páginas com conteúdo interativo. Como a <a href="pages/questao-03/pg3.html" class="bold">Página 3</a>.</p>
+            </article>
+        </section>
+
+        <section id="contato" class="secao content-block">
+            <h2>Contato</h2>
+            <article class="artigo">
+                <h3>Keep in Touch</h3>
+                <p>WhatsApp: <a href="https://wa.me/5591999662759" target="_blank" rel="noopener noreferrer" class="link-normal">(91) 9 9966-2759</a></p>
+                <p>Email: <a href="mailto:j.vitorfdosreis@gmail.com">j.vitorfdosreis@gmail.com</a></p>
+                <p>GitHub: <a href="https://github.com/jotavedreis" target="_blank" rel="noopener noreferrer">github.com/jotavedreis</a></p>
+            </article>
+        </section>
+
+        <!-- Quick links to exercise pages -->
+        <nav class="quick-links" aria-label="Exercícios práticos">
+            <div class="quick-links-header">
+                <p class="section-eyebrow">Práticas</p>
+                <h2 class="section-title">Exercícios disponíveis</h2>
+            </div>
+            <div class="quick-links-list">
+                <a href="pages/questao-02/pg2.html" class="quick-link"><span class="quick-link-number">02</span>Questão 2</a>
+                <a href="pages/questao-03/pg3.html" class="quick-link"><span class="quick-link-number">03</span>Questão 3</a>
+            </div>
+        </nav>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <p>&copy; 2026 <a href="https://github.com/jotavedreis" target="_blank" rel="noopener noreferrer">Jotave</a>. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="../../../index.html" class="footer-link">Hub Principal</a>
+                <a href="../../index.html" class="footer-link">Prog. Web I</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile nav toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navPanel = document.querySelector('.nav-panel');
+
+        if (navToggle && navPanel) {
+            navToggle.addEventListener('click', () => {
+                const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+                navToggle.setAttribute('aria-expanded', !expanded);
+                navPanel.classList.toggle('open');
+            });
+
+            navPanel.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navPanel.classList.remove('open');
+                });
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && navPanel.classList.contains('open')) {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navPanel.classList.remove('open');
+                    navToggle.focus();
+                }
+            });
+        }
+    </script>
+</body>
+</html>
