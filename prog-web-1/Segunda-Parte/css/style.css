@@ -4,6 +4,8 @@
    Herda de base.css (que importa tokens.css + components.css)
    ======================================== */
 
+@import url('./base.css');
+
 /* Page Header - already handled by nav.css .page-header */
 /* Breadcrumb - already handled by nav.css .breadcrumb */
 
