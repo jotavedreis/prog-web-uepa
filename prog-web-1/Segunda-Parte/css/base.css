@@ -4,8 +4,8 @@
    ======================================== */
 
 /* Importa tokens e componentes compartilhados */
-@import url('../../../../style/tokens.css');
-@import url('../../../../style/components.css');
+@import url('../../../style/tokens.css');
+@import url('../../../style/components.css');
 
 /* ========================================
    OVERRIDES LOCAIS - Segunda-Parte
