@@ -22,22 +22,9 @@ body {
     padding: var(--space-6) var(--space-8);
     background: var(--bg-elevated);
     border: var(--border-width) solid var(--border-default);
-    border-top: 3px solid var(--purple-500);
     border-radius: var(--radius-xl);
     box-shadow: var(--shadow-2);
     color: var(--fg-primary);
-    position: relative;
-}
-
-.cabecalho-perfil::before {
-    content: '';
-    position: absolute;
-    top: -3px;
-    left: -1px;
-    right: -1px;
-    height: 3px;
-    background: linear-gradient(90deg, var(--purple-500), var(--purple-300));
-    border-radius: var(--radius-xl) var(--radius-xl) 0 0;
 }
 
 .cabecalho-perfil img.profile-avatar {
@@ -123,22 +110,9 @@ main {
     padding: var(--space-8);
     background: var(--bg-elevated);
     border: var(--border-width) solid var(--border-default);
-    border-top: 3px solid var(--purple-500);
     border-radius: var(--radius-xl);
     box-shadow: var(--shadow-2);
     text-align: left;
-    position: relative;
-}
-
-.boas-vindas.welcome::before {
-    content: '';
-    position: absolute;
-    top: -3px;
-    left: -1px;
-    right: -1px;
-    height: 3px;
-    background: linear-gradient(90deg, var(--purple-500), var(--purple-300));
-    border-radius: var(--radius-xl) var(--radius-xl) 0 0;
 }
 
 .welcome-title {
@@ -185,22 +159,9 @@ main {
     padding: var(--space-6);
     background: var(--bg-elevated);
     border: var(--border-width) solid var(--border-default);
-    border-top: 3px solid var(--purple-500);
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-1);
     transition: box-shadow var(--ease), border-color var(--ease), transform var(--ease);
-    position: relative;
-}
-
-.info-card.bloco::before {
-    content: '';
-    position: absolute;
-    top: -3px;
-    left: -1px;
-    right: -1px;
-    height: 3px;
-    background: linear-gradient(90deg, var(--purple-500), var(--purple-300));
-    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
 }
 
 .info-card.bloco:hover {
@@ -262,21 +223,8 @@ main {
     padding: var(--space-6);
     background: var(--bg-elevated);
     border: var(--border-width) solid var(--border-default);
-    border-top: 3px solid var(--purple-500);
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-1);
-    position: relative;
-}
-
-.caminhos.quick-links::before {
-    content: '';
-    position: absolute;
-    top: -3px;
-    left: -1px;
-    right: -1px;
-    height: 3px;
-    background: linear-gradient(90deg, var(--purple-500), var(--purple-300));
-    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
 }
 
 .caminhos .quick-links-header {

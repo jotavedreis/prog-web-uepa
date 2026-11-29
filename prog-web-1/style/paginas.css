@@ -246,7 +246,6 @@
     padding: var(--space-4) var(--space-5);
     background: var(--bg-elevated);
     border: var(--border-width) solid var(--border-default);
-    border-top: 3px solid var(--purple-500);
     border-radius: var(--radius-md);
     transition: all var(--ease-fast);
     margin: 0;
@@ -256,9 +255,9 @@
 .contato-header + main ul[style*="grid"] li::before {
     content: '';
     position: absolute;
-    top: -3px;
-    left: -1px;
-    right: -1px;
+    top: 0;
+    left: 0;
+    right: 0;
     height: 3px;
     background: linear-gradient(90deg, var(--purple-500), var(--purple-300));
     border-radius: var(--radius-md) var(--radius-md) 0 0;

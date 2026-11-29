@@ -9,7 +9,6 @@ main {
     border-radius: var(--radius-md);
     box-shadow: var(--shadow-2);
     border: var(--border-width) solid var(--border-default);
-    border-top: 3px solid var(--purple-500);
     overflow: hidden;
     min-height: 400px;
 
@@ -17,18 +16,6 @@ main {
     align-items: center;
     justify-content: center;
     justify-items: center;
-    position: relative;
-}
-
-main::before {
-    content: '';
-    position: absolute;
-    top: -3px;
-    left: -1px;
-    right: -1px;
-    height: 3px;
-    background: linear-gradient(90deg, var(--purple-500), var(--purple-300));
-    border-radius: var(--radius-md) var(--radius-md) 0 0;
 }
 
 .page-header,
@@ -39,20 +26,6 @@ main::before {
     box-shadow: var(--shadow-1);
     margin-bottom: var(--space-5);
     border: var(--border-width) solid var(--border-default);
-    border-top: 3px solid var(--purple-500);
-    position: relative;
-}
-
-.page-header::before,
-.site-footer::before {
-    content: '';
-    position: absolute;
-    top: -3px;
-    left: -1px;
-    right: -1px;
-    height: 3px;
-    background: linear-gradient(90deg, var(--purple-500), var(--purple-300));
-    border-radius: var(--radius-md) var(--radius-md) 0 0;
 }
 
 .page-header {

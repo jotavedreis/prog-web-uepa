@@ -12,6 +12,7 @@
   /* --- Purple Accent System --- */
   --purple-900:    #1A0A2E;
   --purple-700:    #2D1B4E;
+  --purple-600:    #6B2FD0;
   --purple-500:    #7B3FE4;
   --purple-400:    #9B6BFF;
   --purple-300:    #C4A3FF;
@@ -615,6 +616,76 @@ img {
 @media (prefers-reduced-motion: reduce) {
   .scanlines::before {
     display: none;
+  }
+}
+
+/* ========================================
+   SUBTLE ASCII BACKGROUND ANIMATION
+   ======================================== */
+
+.ascii-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.03;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, var(--purple-500), transparent),
+    radial-gradient(2px 2px at 40px 70px, var(--purple-400), transparent),
+    radial-gradient(1px 1px at 90px 40px, var(--purple-300), transparent),
+    radial-gradient(1px 1px at 130px 80px, var(--purple-500), transparent),
+    radial-gradient(2px 2px at 160px 30px, var(--purple-400), transparent),
+    radial-gradient(1px 1px at 200px 60px, var(--purple-300), transparent);
+  background-repeat: repeat;
+  background-size: 250px 150px;
+  animation: asciiDrift 60s linear infinite;
+}
+
+@keyframes asciiDrift {
+  0% { background-position: 0 0; }
+  100% { background-position: 250px 150px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ascii-bg {
+    animation: none;
+    opacity: 0.015;
+  }
+}
+
+/* Matrix-style falling characters - even more subtle */
+.ascii-matrix {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.02;
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--purple-500);
+  overflow: hidden;
+}
+
+.ascii-matrix::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, transparent 50%, rgba(123, 63, 228, 0.02) 50%),
+    linear-gradient(90deg, transparent 50%, rgba(123, 63, 228, 0.02) 50%);
+  background-size: 20px 30px;
+  animation: matrixRain 30s linear infinite;
+}
+
+@keyframes matrixRain {
+  0% { background-position: 0 0; }
+  100% { background-position: 0 30px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ascii-matrix::before {
+    animation: none;
   }
 }
 
