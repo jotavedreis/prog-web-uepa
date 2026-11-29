@@ -7,56 +7,82 @@
     <link rel="icon" type="image/x-icon" href="public/favicon/favicon.ico">
     <link rel="apple-touch-icon" href="public/favicon/apple-touch-icon.png">
     <title>Hub de Programação Web | UEPA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/tokens.css">
+    <link rel="stylesheet" href="style/components.css">
     <link rel="stylesheet" href="style/hub.css">
+    <!-- ASCII Campfire from ascii-magic.com -->
+    <script type="module" src="https://www.ascii-magic.com/ascii/ascii.js"></script>
 </head>
 <body>
-    <header class="topo">
-        <a class="marca" href="index.html" aria-label="Voltar ao início">
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <header class="topo" role="banner">
+        <a class="marca" href="index.html" aria-label="Hub de Programação Web - Página inicial">
+            <span class="marca-icon" aria-hidden="true">◄</span>
             <span><em>Programação Web</em></span>
         </a>
     </header>
 
-    <main>
+    <main id="main-content" role="main">
         <section class="hero" aria-labelledby="titulo-principal">
-            <div class="hero-conteudo">
-                <p class="eyebrow">Hub principal · 2026</p>
-                <h1 id="titulo-principal">Programação Web <br> <em>By. <a href="https://github.com/jotavedreis" target="_blank" rel="noopener noreferrer">Jotave</a></em></h1>
-                <p class="intro">Hub para acessar as páginas, experimentos e projetos construídos durante as disciplinas de Programação Web da UEPA.</p>
+            <!-- ASCII Campfire Animation -->
+            <div class="hero-campfire" aria-hidden="true">
+                <ascii-art piece="campfire-under-stars" look="ascii"></ascii-art>
+            </div>
+            <!-- ASCII Blackhole (existing) -->
+            <div class="hero-blackhole" aria-hidden="true">
+                <canvas id="blackhole-canvas"></canvas>
+            </div>
+            <div class="hero-content">
+                <p class="hero-eyebrow">Hub principal · 2026.1</p>
+                <h1 id="titulo-principal" class="hero-title">Programação Web <br> <em class="hero-title-emphasis">By. <a href="https://github.com/jotavedreis" target="_blank" rel="noopener noreferrer" class="hero-title-link">Jotave</a></em></h1>
+                <p class="hero-description">Hub para acessar as páginas, experimentos e projetos construídos durante as disciplinas de Programação Web da UEPA.</p>
+            </div>
+            <div class="scroll-indicator" aria-hidden="true">
+                <span class="visually-hidden">Rolar para baixo</span>
+                <span class="scroll-indicator-line"></span>
+                <span>scroll</span>
             </div>
         </section>
 
-        <section class="disciplinas">
-            <div class="secao-cabecalho">
-                <p class="eyebrow">Escolha uma disciplina</p>
-            </div>
+        <section class="disciplinas" aria-labelledby="disciplinas-titulo">
+            <div class="container">
+                <header class="section-header">
+                    <p class="section-eyebrow">Disciplinas</p>
+                    <h2 id="disciplinas-titulo" class="section-title">Escolha uma disciplina</h2>
+                </header>
 
-            <div class="grade-disciplinas">
-                <a class="disciplina disciplina-principal" href="prog-web-1/index.html" aria-label="Acessar a disciplina de Programação Web I">
-                    <div class="numero">01</div>
-                    <div class="disciplina-texto">
-                        <p class="rotulo">Em andamento</p>
-                        <h2>Programação Web I</h2>
-                        <p>Portfólio, experiências e atividades desenvolvidas ao longo da primeira etapa.</p>
-                    </div>
-                    <span class="seta" aria-hidden="true">↗</span>
-                </a>
+                <div class="courses-grid">
+                    <a class="course-card course-card-primary" href="prog-web-1/index.html" aria-label="Acessar a disciplina de Programação Web I">
+                        <span class="course-card-number">01</span>
+                        <span class="course-card-label">Em andamento</span>
+                        <h3 class="course-card-title">Programação Web I</h3>
+                        <p class="course-card-description">Portfólio, experiências e atividades desenvolvidas ao longo da primeira etapa.</p>
+                        <span class="course-card-arrow" aria-hidden="true">↗</span>
+                    </a>
 
-                <div class="disciplina disciplina-futura" aria-label="Programação Web II em breve">
-                    <div class="numero">02</div>
-                    <div class="disciplina-texto">
-                        <p class="rotulo">Em breve</p>
-                        <h2>Programação Web II</h2>
-                        <p>Um novo espaço para os projetos e aprendizados da próxima disciplina.</p>
+                    <div class="course-card course-card-secondary" aria-label="Programação Web II em breve">
+                        <span class="course-card-number">02</span>
+                        <span class="course-card-label">Em breve</span>
+                        <h3 class="course-card-title">Programação Web II</h3>
+                        <p class="course-card-description">Um novo espaço para os projetos e aprendizados da próxima disciplina.</p>
+                        <span class="course-card-badge badge badge-secondary">Próxima etapa</span>
                     </div>
-                    <span class="badge">Próxima etapa</span>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer>
-        <p>Universidade do Estado do Pará</p>
-        <p>&copy; 2026 João Vitor F. dos Reis. Todos direitos reservados.</p>
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <p>Universidade do Estado do Pará</p>
+            <p>&copy; 2026 João Vitor F. dos Reis. Todos direitos reservados.</p>
+        </div>
     </footer>
+    <script src="public/js/ascii-blackhole.js"></script>
+    <script type="module" src="public/js/ascii-campfire.js"></script>
 </body>
 </html>

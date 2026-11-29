@@ -3,66 +3,152 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contato</title>
-    <link id="stylesheet" rel="stylesheet" href="../style/main.css">
+    <title>Contato | Prog. Web I</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style/tokens.css">
+    <link rel="stylesheet" href="../../style/nav.css">
+    <link rel="stylesheet" href="../../style/components.css">
+    <link rel="stylesheet" href="../style/main.css">
     <link rel="stylesheet" href="../style/paginas.css">
     <link rel="icon" href="../public/imgs/favicon/favicon.ico" type="image/x-icon">
     <link rel="apple-touch-icon" href="../public/imgs/favicon/apple-touch-icon.png">
 </head>
 <body>
-    <header>
-        <a href="../index.html" class="btn-telas">Voltar para a página principal</a>
-    </header>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
 
-    <main>
-        <article class="bloco">
+    <!-- Shared Navigation -->
+    <nav class="nav" role="navigation" aria-label="Navegação principal">
+        <div class="nav-inner">
+            <a class="nav-brand" href="../../index.html" aria-label="Voltar ao Hub Principal">
+                <span class="nav-brand-icon" aria-hidden="true">◄</span>
+                <span>Hub</span>
+            </a>
+
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Alternar menu de navegação">
+                <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+
+            <div class="nav-panel" id="nav-panel" role="navigation">
+                <ul class="nav-panel-list">
+                    <li><a class="nav-panel-link" href="../index.html">Perfil</a></li>
+                    <li><a class="nav-panel-link" href="portifolio.html">Portfólio</a></li>
+                    <li><a class="nav-panel-link" href="experiencia.html">Experiência</a></li>
+                    <li><a class="nav-panel-link" href="contato.html" aria-current="page">Contato</a></li>
+                    <li><a class="nav-panel-link nav-panel-link-highlight" href="../Segunda-Parte/index.html">Exercícios JS</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" role="main">
+        <header class="contato-header">
             <h1>Contato</h1>
-            <p>
-                Esta páginas contém minhas informações de contato, incluindo endereço de e-mail, número de telefone e links para minhas redes sociais. Sinta-se à vontade para entrar em contato comigo para qualquer dúvida, sugestão ou oportunidade de colaboração. Estou aberto a novas conexões e ficarei feliz em responder suas mensagens.
-            </p>
-        </article>
+        </header>
 
-        <section class="bloco">
-            <h1>Contatos</h1>
-            <ul>
-                <li>Email: <a href="mailto:j.vitorfreis@gmail.com" target="_blank">j.vitorfreis@gmail.com</a></li>
-                <li>WhatsApp: <a href="https://wa.me/5591999662759" target="_blank">(91) 99966-2759</a></li>
-                <li>LinkedIn: <a href="https://www.linkedin.com/in/joaovitor-reis/" target="_blank">https://www.linkedin.com/in/joaovitor-reis/</a></li>
-                <li>GitHub: <a href="https://github.com/jotavedreis" target="_blank">https://github.com/jotavedreis</a></li>
-                <li>Instagram: <a href="https://www.instagram.com/_jotavetech/" target="_blank">https://www.instagram.com/_jotavetech/</a></li>
-            </ul>
-        </section>
+        <div class="page-content">
+            <section class="bloco content-block">
+                <h2>Entre em contato</h2>
+                <p>Esta página contém minhas informações de contato, incluindo endereço de e-mail, número de telefone e links para minhas redes sociais. Sinta-se à vontade para entrar em contato comigo para qualquer dúvida, sugestão ou oportunidade de colaboração. Estou aberto a novas conexões e ficarei feliz em responder suas mensagens.</p>
+            </section>
 
-        <section class="bloco">
-            <h1>Envie uma mensagem</h1>
-            <form action="mailto:teste@gmail.com" method="post" enctype="text/plain">
-                <p>Preencha o formulário abaixo para enviar uma mensagem:</p>
+            <section class="bloco content-block">
+                <h2>Contatos diretos</h2>
+                <ul style="list-style: none; padding: 0; display: grid; gap: var(--space-3);">
+                    <li style="display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3); background: var(--panel); border-radius: var(--radius-md);">
+                        <span style="font-family: var(--font-mono); font-size: var(--text-sm); color: var(--muted); min-width: 80px;">Email</span>
+                        <a href="mailto:j.vitorfreis@gmail.com" style="font-weight: var(--weight-medium);">j.vitorfreis@gmail.com</a>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3); background: var(--panel); border-radius: var(--radius-md);">
+                        <span style="font-family: var(--font-mono); font-size: var(--text-sm); color: var(--muted); min-width: 80px;">WhatsApp</span>
+                        <a href="https://wa.me/5591999662759" target="_blank" rel="noopener noreferrer" style="font-weight: var(--weight-medium);">(91) 99966-2759</a>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3); background: var(--panel); border-radius: var(--radius-md);">
+                        <span style="font-family: var(--font-mono); font-size: var(--text-sm); color: var(--muted); min-width: 80px;">LinkedIn</span>
+                        <a href="https://www.linkedin.com/in/joaovitor-reis/" target="_blank" rel="noopener noreferrer" style="font-weight: var(--weight-medium);">linkedin.com/in/joaovitor-reis</a>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3); background: var(--panel); border-radius: var(--radius-md);">
+                        <span style="font-family: var(--font-mono); font-size: var(--text-sm); color: var(--muted); min-width: 80px;">GitHub</span>
+                        <a href="https://github.com/jotavedreis" target="_blank" rel="noopener noreferrer" style="font-weight: var(--weight-medium);">github.com/jotavedreis</a>
+                    </li>
+                    <li style="display: flex; align-items: center; gap: var(--space-3); padding: var(--space-3); background: var(--panel); border-radius: var(--radius-md);">
+                        <span style="font-family: var(--font-mono); font-size: var(--text-sm); color: var(--muted); min-width: 80px;">Instagram</span>
+                        <a href="https://www.instagram.com/_jotavetech/" target="_blank" rel="noopener noreferrer" style="font-weight: var(--weight-medium);">@_jotavetech</a>
+                    </li>
+                </ul>
+            </section>
 
-                <label>Nome <input type="text" id="nome" name="nome" required></label>
+            <section class="bloco content-block">
+                <h2>Envie uma mensagem</h2>
+                <form action="mailto:j.vitorfreis@gmail.com" method="post" enctype="text/plain" style="max-width: 560px;">
+                    <p style="color: var(--muted); margin-bottom: var(--space-4);">Preencha o formulário abaixo para enviar uma mensagem:</p>
 
-                <label>E-mail <input type="email" id="email" name="email" required></label>
+                    <div class="form-group">
+                        <label class="form-label" for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" class="form-input" required placeholder="Seu nome">
+                    </div>
 
-                <label>Assunto <input type="text" id="assunto" name="assunto" required></label>
+                    <div class="form-group">
+                        <label class="form-label" for="email">E-mail</label>
+                        <input type="email" id="email" name="email" class="form-input" required placeholder="seu@email.com">
+                    </div>
 
-                <label>Mensagem <textarea id="mensagem" name="mensagem" rows="6" required></textarea></label>
+                    <div class="form-group">
+                        <label class="form-label" for="assunto">Assunto</label>
+                        <input type="text" id="assunto" name="assunto" class="form-input" required placeholder="Assunto da mensagem">
+                    </div>
 
-                <button type="submit">Enviar mensagem</button>
-            </form>
-        </section>
+                    <div class="form-group">
+                        <label class="form-label" for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" class="form-textarea" rows="6" required placeholder="Sua mensagem..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary form-submit">Enviar mensagem</button>
+                </form>
+            </section>
+        </div>
     </main>
 
-    <footer>
-        <p>&copy; 2026 João Vitor F. dos Reis. Todos direitos reservados.</p>
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <p>&copy; 2026 João Vitor F. dos Reis. Todos direitos reservados.</p>
+            <div class="footer-links">
+                <a href="../../index.html" class="footer-link">Hub Principal</a>
+                <a href="../index.html" class="footer-link">Prog. Web I</a>
+                <a href="https://github.com/jotavedreis" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+            </div>
+        </div>
     </footer>
 
-    <aside>
-        <h2>Outras Páginas</h2>
-            <a href="../index.html">Página Principal</a>
-            <a href="experiencia.html">Experiência</a>
-            <a href="portifolio.html">Portfólio</a>
-    </aside>
+    <script src="../js/vlibras.js"></script>
+    <script>
+        // Mobile nav toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navPanel = document.querySelector('.nav-panel');
 
+        if (navToggle && navPanel) {
+            navToggle.addEventListener('click', () => {
+                const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+                navToggle.setAttribute('aria-expanded', !expanded);
+                navPanel.classList.toggle('open');
+            });
+
+            navPanel.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navPanel.classList.remove('open');
+                });
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && navPanel.classList.contains('open')) {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navPanel.classList.remove('open');
+                    navToggle.focus();
+                }
+            });
+        }
+    </script>
 </body>
-<script src="../js/vlibras.js"></script>
-
 </html>

@@ -4,99 +4,156 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Página principal do projeto de Programação Web I, contendo informações sobre o autor e links para atividades.">
-    <title>Página Principal</title>
+    <title>Prog. Web I | UEPA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style/tokens.css">
+    <link rel="stylesheet" href="../style/nav.css">
+    <link rel="stylesheet" href="../style/components.css">
     <link rel="stylesheet" href="style/main.css">
     <link rel="stylesheet" href="style/home.css">
     <link rel="stylesheet" href="style/paginas.css">
     <link rel="icon" href="public/imgs/favicon/favicon.ico" type="image/x-icon">
     <link rel="apple-touch-icon" href="public/imgs/favicon/apple-touch-icon.png">
+    <!-- ASCII Campfire from ascii-magic.com -->
+    <script type="module" src="https://www.ascii-magic.com/ascii/ascii.js"></script>
 </head>
 <body>
-    <header class="cabecalho-perfil">
-        <img src="https://avatars.githubusercontent.com/u/141349338?v=4" alt="Foto João Vitor Reis">
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
 
-        <section class="identificacao">
-            <h1>João Vitor F. dos Reis</h1>
-            <p class="funcao">Estudante de Engenharia de Software</p>
-            <div class="dados-academicos">
-                <span>Matrícula: 20260024389</span>
-                <span>Turma: BES2026</span>
+    <!-- Shared Navigation -->
+    <nav class="nav" role="navigation" aria-label="Navegação principal">
+        <div class="nav-inner">
+            <a class="nav-brand" href="../index.html" aria-label="Voltar ao Hub Principal">
+                <span class="nav-brand-icon" aria-hidden="true">◄</span>
+                <span>Hub</span>
+            </a>
+
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Alternar menu de navegação">
+                <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+
+            <div class="nav-panel" id="nav-panel" role="navigation">
+                <ul class="nav-panel-list">
+                    <li><a class="nav-panel-link" href="index.html" aria-current="page">Perfil</a></li>
+                    <li><a class="nav-panel-link" href="pages/portifolio.html">Portfólio</a></li>
+                    <li><a class="nav-panel-link" href="pages/experiencia.html">Experiência</a></li>
+                    <li><a class="nav-panel-link" href="pages/contato.html">Contato</a></li>
+                    <li><a class="nav-panel-link nav-panel-link-highlight" href="Segunda-Parte/index.html">Exercícios JS</a></li>
+                </ul>
             </div>
-        </section>
-    </header>
-
-    <nav class="menu-principal" aria-label="Navegação principal">
-        <a href="../index.html" aria-label="Voltar ao Hub Principal">Hub Principal</a>
-        <a href="pages/portifolio.html" aria-label="Acessar o Portfólio">Portfólio</a>
-        <a href="pages/experiencia.html" aria-label="Acessar a Experiência">Experiência</a>
-        <a href="pages/contato.html" aria-label="Acessar o Contato">Contato</a>
+        </div>
     </nav>
 
-    <main>
-        <section class="boas-vindas bloco">
+    <main id="main-content" role="main">
+        <header class="cabecalho-perfil" role="banner">
+            <img src="https://avatars.githubusercontent.com/u/141349338?v=4" alt="Foto João Vitor Reis" class="profile-avatar">
+
+            <section class="identificacao">
+                <h1 class="profile-name">João Vitor F. dos Reis</h1>
+                <p class="profile-role">Estudante de Engenharia de Software</p>
+                <div class="dados-academicos profile-meta">
+                    <span class="profile-meta-item">Matrícula: 20260024389</span>
+                    <span class="profile-meta-item">Turma: BES2026</span>
+                </div>
+            </section>
+            <!-- ASCII Campfire Animation -->
+            <div class="hero-campfire" aria-hidden="true" style="position: absolute; top: var(--space-4); right: var(--space-4); width: min(25vw, 200px); aspect-ratio: 1 / 1; pointer-events: none; opacity: 0.6; filter: drop-shadow(0 0 16px var(--glow-purple));">
+                <ascii-art piece="campfire-under-stars" look="ascii"></ascii-art>
+            </div>
+        </header>
+
+        <section class="boas-vindas welcome" aria-labelledby="boas-vindas-titulo">
             <div class="boas-vindas-conteudo">
-                <h1>Prog. Web I</h1>
-                <p>
-                    Aqui você encontrará informações sobre o projeto de Programação Web I, incluindo detalhes sobre o autor (eu ;P).
-                </p>
-                <div class="acoes-principais">
-                    <a class="btn-telas" href="pages/portifolio.html">Ver meu portfólio</a>
-                    <a class="link-secundario" href="pages/contato.html">Entrar em contato</a>
+                <h1 id="boas-vindas-titulo" class="welcome-title">Prog. Web I</h1>
+                <p class="welcome-text">Aqui você encontrará informações sobre o projeto de Programação Web I, incluindo detalhes sobre o autor (eu ;P).</p>
+                <div class="acoes-principais welcome-actions">
+                    <a class="btn btn-primary" href="pages/portifolio.html">Ver meu portfólio</a>
+                    <a class="btn btn-ghost" href="pages/contato.html">Entrar em contato</a>
                 </div>
             </div>
         </section>
 
-        <section class="informacoes-iniciais">
-            <article class="bloco">
-                <p class="etiqueta">Sobre mim</p>
-                <h2>Quem sou eu</h2>
-                <p>
-                    Olá, mundo! Meu nome é João Vitor, mas pode me chamar de Jotave. Sou estudante de Engenharia
-                    de Software na Universidade do Estado do Pará (UEPA) e estou entusiasmado em compartilhar
-                    minha jornada acadêmica e minhas experiências.
-                </p>
-            </article>
+        <section class="informacoes-iniciais" aria-labelledby="info-titulo">
+            <div class="container">
+                <header class="section-header" style="margin-bottom: var(--space-6);">
+                    <p class="section-eyebrow">Informações</p>
+                    <h2 id="info-titulo" class="section-title">Sobre o projeto</h2>
+                </header>
 
-            <article class="bloco">
-                <p class="etiqueta">Acompanhe o projeto</p>
-                <h2>Informações importantes</h2>
-                <p>
-                    Os arquivos estão disponíveis no
-                    <a href="https://github.com/jotavedreis/prog-web-uepa" target="_blank" rel="noopener noreferrer">GitHub</a>.
-                    O site também pode ser visualizado pelo
-                    <a href="https://jotavedreis.github.io/prog-web-uepa/" target="_blank" rel="noopener noreferrer">jotavedreis.github.io/prog-web-uepa/</a>.
-                    <br>
-                    Ou ainda pelo QR Code abaixo, que direciona para a página principal do projeto.
-                    <img src="public/imgs/qr-code.jpg" alt="Qr Code para o Github.">
-                </p>
-            </article>
+                <div class="info-grid">
+                    <article class="info-card bloco">
+                        <p class="info-card-label etiqueta">Sobre mim</p>
+                        <h2 class="info-card-title">Quem sou eu</h2>
+                        <p class="info-card-text">Olá, mundo! Meu nome é João Vitor, mas pode me chamar de Jotave. Sou estudante de Engenharia de Software na Universidade do Estado do Pará (UEPA) e estou entusiasmado em compartilhar minha jornada acadêmica e minhas experiências.</p>
+                    </article>
+
+                    <article class="info-card bloco">
+                        <p class="info-card-label etiqueta">Acompanhe o projeto</p>
+                        <h2 class="info-card-title">Informações importantes</h2>
+                        <p class="info-card-text">Os arquivos estão disponíveis no <a href="https://github.com/jotavedreis/prog-web-uepa" target="_blank" rel="noopener noreferrer">GitHub</a>. O site também pode ser visualizado pelo <a href="https://jotavedreis.github.io/prog-web-uepa/" target="_blank" rel="noopener noreferrer">jotavedreis.github.io/prog-web-uepa/</a>.</p>
+                        <img src="public/imgs/qr-code.jpg" alt="QR Code para o GitHub do projeto" class="qr-code">
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <nav class="caminhos bloco" aria-label="Acesso rápido às páginas">
-            <div>
-                <p class="etiqueta">Continue explorando</p>
-                <h2>Conheça outras partes do projeto</h2>
+        <nav class="caminhos quick-links" aria-label="Acesso rápido às páginas">
+            <div class="quick-links-header">
+                <p class="section-eyebrow">Navegação</p>
+                <h2 class="section-title">Continue explorando</h2>
             </div>
-            <div class="lista-caminhos">
-                <a href="pages/portifolio.html"><span>01</span>Portfólio</a>
-                <a href="pages/experiencia.html"><span>02</span>Experiência</a>
-                <a href="pages/contato.html"><span>03</span>Contato</a>
+            <div class="quick-links-list lista-caminhos">
+                <a href="pages/portifolio.html" class="quick-link"><span class="quick-link-number">01</span>Portfólio</a>
+                <a href="pages/experiencia.html" class="quick-link"><span class="quick-link-number">02</span>Experiência</a>
+                <a href="pages/contato.html" class="quick-link"><span class="quick-link-number">03</span>Contato</a>
+                <a href="Segunda-Parte/index.html" class="quick-link quick-link-highlight"><span class="quick-link-number">04</span>Exercícios JS</a>
             </div>
         </nav>
     </main>
 
-    <aside>
-        <h2>Outras Páginas</h2>
-            <a href="pages/portifolio.html" aria-label="Acessar o Portfólio">Portifólio</a>
-            <a href="pages/experiencia.html" aria-label="Acessar a Experiência">Experiência</a>
-            <a href="pages/contato.html" aria-label="Acessar o Contato">Contato</a>
-    </aside>
-
-    <footer>
-        <p>&copy; 2026 João Vitor F. dos Reis. Todos direitos reservados.</p>
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <p>&copy; 2026 João Vitor F. dos Reis. Todos direitos reservados.</p>
+            <div class="footer-links">
+                <a href="../index.html" class="footer-link">Hub Principal</a>
+                <a href="https://github.com/jotavedreis" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+            </div>
+        </div>
     </footer>
+
+    <script src="js/vlibras.js"></script>
+    <script type="module" src="public/js/ascii-campfire.js"></script>
+    <script>
+        // Mobile nav toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navPanel = document.querySelector('.nav-panel');
+
+        if (navToggle && navPanel) {
+            navToggle.addEventListener('click', () => {
+                const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+                navToggle.setAttribute('aria-expanded', !expanded);
+                navPanel.classList.toggle('open');
+            });
+
+            // Close on link click (mobile)
+            navPanel.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navPanel.classList.remove('open');
+                });
+            });
+
+            // Close on escape
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && navPanel.classList.contains('open')) {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navPanel.classList.remove('open');
+                    navToggle.focus();
+                }
+            });
+        }
+    </script>
 </body>
-
-<script src="js/vlibras.js"></script>
-
 </html>

@@ -3,55 +3,113 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Experiência</title>
+    <title>Experiência | Prog. Web I</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../style/tokens.css">
+    <link rel="stylesheet" href="../../style/nav.css">
+    <link rel="stylesheet" href="../../style/components.css">
     <link rel="stylesheet" href="../style/main.css">
     <link rel="stylesheet" href="../style/paginas.css">
     <link rel="icon" href="../public/imgs/favicon/favicon.ico" type="image/x-icon">
     <link rel="apple-touch-icon" href="../public/imgs/favicon/apple-touch-icon.png">
 </head>
 <body>
-    <header>
-        <h1>Experiência</h1>
-        <a href="../index.html" class="btn-telas">Voltar para a página principal</a>
-    </header>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
 
-    <main>
-        <article class="bloco">
-            <h1>Experiência</h1>
-            <p>
-                Esta página apresenta informações sobre minha experiência profissional, incluindo projetos, atividades e conquistas relevantes. Aqui você encontrará detalhes sobre meu histórico de trabalho, habilidades adquiridas e contribuições significativas em diferentes contextos profissionais.
-            </p>
-        </article>
+    <!-- Shared Navigation -->
+    <nav class="nav" role="navigation" aria-label="Navegação principal">
+        <div class="nav-inner">
+            <a class="nav-brand" href="../../index.html" aria-label="Voltar ao Hub Principal">
+                <span class="nav-brand-icon" aria-hidden="true">◄</span>
+                <span>Hub</span>
+            </a>
 
-        <div class="bloco">
-            <h1>Formação Acadêmica</h1>
-            <ul>
-                <li>Técnico em Informática, Instituto Federal do Pará <span class="instituicao">(IFPA)</span></li>
-                <li>Engenharia de Software, Universidade do Estado do Pará <span class="instituicao">(UEPA)</span></li>
-            </ul>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Alternar menu de navegação">
+                <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+
+            <div class="nav-panel" id="nav-panel" role="navigation">
+                <ul class="nav-panel-list">
+                    <li><a class="nav-panel-link" href="../index.html">Perfil</a></li>
+                    <li><a class="nav-panel-link" href="portifolio.html">Portfólio</a></li>
+                    <li><a class="nav-panel-link" href="experiencia.html" aria-current="page">Experiência</a></li>
+                    <li><a class="nav-panel-link" href="contato.html">Contato</a></li>
+                    <li><a class="nav-panel-link nav-panel-link-highlight" href="../Segunda-Parte/index.html">Exercícios JS</a></li>
+                </ul>
+            </div>
         </div>
+    </nav>
 
-        <div class="bloco">
-            <h1>Experiência Profissional</h1>
-            <ul>
-                <li>AWS Student Leadership Program</li>
-                <li>Freelancer: Trabalho autônomo</li>
-            </ul>
+    <main id="main-content" role="main">
+        <header class="experiencia-header">
+            <h1>Experiência</h1>
+        </header>
+
+        <div class="page-content">
+            <section class="bloco content-block">
+                <h2>Sobre minha experiência</h2>
+                <p>Esta página apresenta informações sobre minha experiência profissional, incluindo projetos, atividades e conquistas relevantes. Aqui você encontrará detalhes sobre meu histórico de trabalho, habilidades adquiridas e contribuições significativas em diferentes contextos profissionais.</p>
+            </section>
+
+            <section class="bloco content-block">
+                <h2>Formação Acadêmica</h2>
+                <ul>
+                    <li>Técnico em Informática, Instituto Federal do Pará <span class="instituicao">(IFPA)</span></li>
+                    <li>Engenharia de Software, Universidade do Estado do Pará <span class="instituicao">(UEPA)</span></li>
+                </ul>
+            </section>
+
+            <section class="bloco content-block">
+                <h2>Experiência Profissional</h2>
+                <ul>
+                    <li>AWS Student Leadership Program</li>
+                    <li>Freelancer: Trabalho autônomo</li>
+                </ul>
+            </section>
         </div>
     </main>
 
-    <footer>
-        <p>&copy; 2026 João Vitor F. dos Reis. Todos direitos reservados.</p>
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <p>&copy; 2026 João Vitor F. dos Reis. Todos direitos reservados.</p>
+            <div class="footer-links">
+                <a href="../../index.html" class="footer-link">Hub Principal</a>
+                <a href="../index.html" class="footer-link">Prog. Web I</a>
+                <a href="https://github.com/jotavedreis" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+            </div>
+        </div>
     </footer>
 
-    <aside>
-        <h2>Outras Páginas</h2>
-            <a href="../index.html">Página Principal</a>
-            <a href="portifolio.html">Portfólio</a>
-            <a href="contato.html">Contato</a>
-    </aside>
+    <script src="../js/vlibras.js"></script>
+    <script>
+        // Mobile nav toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navPanel = document.querySelector('.nav-panel');
 
+        if (navToggle && navPanel) {
+            navToggle.addEventListener('click', () => {
+                const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+                navToggle.setAttribute('aria-expanded', !expanded);
+                navPanel.classList.toggle('open');
+            });
+
+            navPanel.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navPanel.classList.remove('open');
+                });
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && navPanel.classList.contains('open')) {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navPanel.classList.remove('open');
+                    navToggle.focus();
+                }
+            });
+        }
+    </script>
 </body>
-<script src="../js/vlibras.js"></script>
-
 </html>
