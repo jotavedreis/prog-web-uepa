@@ -690,6 +690,49 @@ img {
 }
 
 /* ========================================
+   ASCII TEMPLE BACKGROUND IMAGE
+   ======================================== */
+
+.ascii-temple-bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.04;
+  background-image: url('../public/images/ASCII-Temple.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  filter: grayscale(1) contrast(1.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ascii-temple-bg {
+    opacity: 0.02;
+  }
+}
+
+/* Alternative: tiled version for larger screens */
+.ascii-temple-bg-tiled {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+  opacity: 0.03;
+  background-image: url('../public/images/ASCII-Temple.jpg');
+  background-size: 800px auto;
+  background-position: center;
+  background-repeat: repeat;
+  filter: grayscale(1) contrast(1.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ascii-temple-bg-tiled {
+    opacity: 0.015;
+  }
+}
+
+/* ========================================
    ASCII DECORATIVE CORNERS
    ======================================== */
 

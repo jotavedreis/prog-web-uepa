@@ -84,6 +84,10 @@
     filter: drop-shadow(0 0 24px var(--glow-purple));
 }
 
+.hero-title {
+    font-size: var(--text-5xl);
+}
+
 .hero-campfire ascii-art {
     display: block;
     width: 100%;
