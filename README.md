@@ -24,7 +24,7 @@ prog-web-uepa/
 │   │   ├── experiencia.html
 │   │   └── contato.html
 │   └── Segunda-Parte/
-│       ├── index.html           # Exercícios JS (landing)
+│       ├── index.html           # Exercícios (landing)
 │       ├── css/
 │       │   ├── base.css         # Wrapper fino (importa tokens globais)
 │       │   └── style.css        # Estilos específicos
@@ -32,10 +32,19 @@ prog-web-uepa/
 │           ├── questao-02/
 │           │   ├── pg2.html
 │           │   └── css/pg2.css
-│           └── questao-03/
-│               ├── pg3.html
-│               ├── css/pg3.css
-│               └── js/pg3.js
+│           ├── questao-03/
+│           │   ├── pg3.html
+│           │   ├── css/pg3.css
+│           │   └── js/pg3.js
+│           ├── questao-04/
+│           │   ├── pg4.html
+│           │   ├── css/pg4.css
+│           │   └── js/pg4.js
+│           └── questao-05/
+│               ├── pg5.html
+│               ├── css/pg5.css
+│               └── js/pg5.js
+│
 └── public/                      # Assets estáticos (favicons, imagens, JS)
 ```
 

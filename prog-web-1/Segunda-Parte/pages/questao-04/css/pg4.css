@@ -1,0 +1,97 @@
+/* ========================================
+   Questão 04 - Estilos específicos
+   ======================================== */
+
+.exercise-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-6);
+    padding: var(--space-8);
+    text-align: center;
+}
+
+.exercise-title {
+    font-family: var(--font-mono);
+    font-size: var(--text-4xl);
+    font-weight: 600;
+    color: var(--fg-primary);
+    transition: color var(--ease), transform var(--ease);
+}
+
+.exercise-title.alterado {
+    color: var(--purple-400);
+    transform: scale(1.05);
+}
+
+.exercise-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4);
+    justify-content: center;
+}
+
+/* Exercise-specific buttons (prefixed to avoid global .btn conflicts) */
+.ex-btn {
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    font-weight: 500;
+    padding: var(--space-3) var(--space-6);
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--ease-fast);
+    min-width: 180px;
+}
+
+.ex-btn:focus-visible {
+    outline: 2px solid var(--purple-500);
+    outline-offset: 2px;
+}
+
+.ex-btn-primary {
+    background: linear-gradient(135deg, var(--purple-500), var(--purple-700));
+    color: var(--fg-primary);
+    box-shadow: 0 0 20px var(--glow-purple);
+}
+
+.ex-btn-primary:hover {
+    background: linear-gradient(135deg, var(--purple-400), var(--purple-500));
+    box-shadow: 0 0 32px var(--glow-purple-strong);
+    transform: translateY(-2px);
+}
+
+.ex-btn-primary:active {
+    transform: translateY(0);
+}
+
+.ex-btn-secondary {
+    background: var(--bg-elevated);
+    color: var(--fg-primary);
+    border: 1px solid var(--border-default);
+}
+
+.ex-btn-secondary:hover {
+    background: var(--bg-hover);
+    border-color: var(--border-accent);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-1);
+}
+
+.ex-btn-secondary:active {
+    transform: translateY(0);
+}
+
+/* Page background transition */
+body {
+    transition: background-color var(--ease);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .exercise-title,
+    .ex-btn,
+    body {
+        transition: none;
+    }
+}

@@ -1,0 +1,184 @@
+/* ========================================
+   Questão 05 - Estilos específicos
+   ======================================== */
+
+.exercise-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-6);
+    padding: var(--space-8);
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.keyword-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    width: 100%;
+}
+
+.keyword-label {
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--fg-muted);
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.keyword-input-group {
+    display: flex;
+    gap: var(--space-3);
+}
+
+.keyword-input {
+    flex: 1;
+    min-width: 0;
+    padding: var(--space-3) var(--space-4);
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    color: var(--fg-primary);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-md);
+    transition: border-color var(--ease-fast), box-shadow var(--ease-fast);
+}
+
+.keyword-input:focus {
+    outline: none;
+    border-color: var(--purple-500);
+    box-shadow: 0 0 0 3px var(--glow-purple);
+}
+
+.keyword-input::placeholder {
+    color: var(--fg-muted);
+}
+
+.keyword-btn {
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    font-weight: 500;
+    padding: var(--space-3) var(--space-5);
+    border: none;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--ease-fast);
+    white-space: nowrap;
+}
+
+.keyword-btn:focus-visible {
+    outline: 2px solid var(--purple-500);
+    outline-offset: 2px;
+}
+
+.keyword-btn-add {
+    background: linear-gradient(135deg, var(--purple-500), var(--purple-700));
+    color: var(--fg-primary);
+    box-shadow: 0 0 20px var(--glow-purple);
+}
+
+.keyword-btn-add:hover {
+    background: linear-gradient(135deg, var(--purple-400), var(--purple-500));
+    box-shadow: 0 0 32px var(--glow-purple-strong);
+    transform: translateY(-1px);
+}
+
+.keyword-btn-add:active {
+    transform: translateY(0);
+}
+
+.keyword-list {
+    list-style: none;
+    padding: 0;
+    margin: var(--space-4) 0 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.keyword-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    background: var(--bg-elevated);
+    border: 1px solid var(--border-default);
+    border-radius: var(--radius-md);
+    transition: border-color var(--ease-fast), box-shadow var(--ease-fast);
+}
+
+.keyword-item:hover {
+    border-color: var(--border-accent);
+    box-shadow: var(--shadow-1);
+}
+
+.keyword-text {
+    flex: 1;
+    text-align: left;
+    font-family: var(--font-mono);
+    font-size: var(--text-base);
+    color: var(--fg-primary);
+    word-break: break-word;
+}
+
+.keyword-btn-remove {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    line-height: 1;
+    color: var(--fg-muted);
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: all var(--ease-fast);
+}
+
+.keyword-btn-remove:hover {
+    color: var(--error);
+    background: var(--error-light);
+    border-color: var(--error);
+}
+
+.keyword-btn-remove:focus-visible {
+    outline: 2px solid var(--error);
+    outline-offset: 2px;
+}
+
+.keyword-btn-remove:active {
+    transform: scale(0.95);
+}
+
+.keyword-list:empty::after {
+    content: 'Nenhuma palavra-chave adicionada';
+    display: block;
+    padding: var(--space-6);
+    color: var(--fg-muted);
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    text-align: center;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .keyword-input,
+    .keyword-btn,
+    .keyword-item,
+    .keyword-btn-remove {
+        transition: none;
+    }
+}
