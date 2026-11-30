@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questão 06 - JavaScript Interativo | Exercícios</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../../style/tokens.css">
+    <link rel="stylesheet" href="../../../../style/nav.css">
+    <link rel="stylesheet" href="../../../../style/components.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="css/pg6.css">
+    <link rel="icon" type="image/x-icon" href="../../../../public/favicon/favicon.ico">
+    <link rel="apple-touch-icon" href="../../../../public/favicon/apple-touch-icon.png">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+    <!-- Subtle ASCII background animation -->
+    <div class="ascii-bg" aria-hidden="true"></div>
+    <div class="ascii-matrix" aria-hidden="true"></div>
+    <!-- ASCII Temple background image -->
+    <div class="ascii-temple-bg" aria-hidden="true"></div>
+
+    <!-- Shared Navigation -->
+    <nav class="nav" role="navigation" aria-label="Navegação principal">
+        <div class="nav-inner">
+            <a class="nav-brand" href="../../../../index.html" aria-label="Voltar ao Hub Principal">
+                <span class="nav-brand-icon" aria-hidden="true">◄</span>
+                <span>Hub</span>
+            </a>
+
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-panel" aria-label="Alternar menu de navegação">
+                <span class="nav-toggle-icon" aria-hidden="true"></span>
+            </button>
+
+            <div class="nav-panel" id="nav-panel" role="navigation">
+                <ul class="nav-panel-list">
+                    <li><a class="nav-panel-link" href="../../../perfil.html">Perfil</a></li>
+                    <li><a class="nav-panel-link" href="../../../pages/portifolio.html">Portfólio</a></li>
+                    <li><a class="nav-panel-link" href="../../../pages/experiencia.html">Experiência</a></li>
+                    <li><a class="nav-panel-link" href="../../../pages/contato.html">Contato</a></li>
+                    <li><a class="nav-panel-link nav-panel-link-highlight" href="../../exercicios-js.html" aria-current="page">Exercícios</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header with Breadcrumb -->
+    <header class="page-header" role="banner">
+        <div class="page-header-content">
+            <nav class="breadcrumb" aria-label="Navegação estrutural">
+                <a class="breadcrumb-link" href="../../../../index.html">Hub</a>
+                <span class="breadcrumb-separator" aria-hidden="true">/</span>
+                <a class="breadcrumb-link" href="../../../perfil.html">Prog. Web I</a>
+                <span class="breadcrumb-separator" aria-hidden="true">/</span>
+                <a class="breadcrumb-link" href="../../exercicios-js.html">Exercícios</a>
+                <span class="breadcrumb-separator" aria-hidden="true">/</span>
+                <span class="breadcrumb-current" aria-current="page">Questão 06</span>
+            </nav>
+            <h1 class="page-header-title">Questão 06</h1>
+            <p class="page-header-subtitle">Formulário de login com validação</p>
+            <button type="button" onclick="history.back()" class="btn btn-secondary">Voltar aos exercícios</button>
+        </div>
+    </header>
+
+    <main id="main-content" role="main">
+        <section class="content-block" style="margin-bottom: var(--space-6);">
+            <div class="login-container">
+                <h2 class="login-title">Login</h2>
+                <form id="form-login" class="login-form" novalidate>
+                    <div class="form-field" id="field-email">
+                        <label for="input-email" class="form-label">E-mail</label>
+                        <input
+                            type="email"
+                            id="input-email"
+                            class="form-input"
+                            placeholder="seu@email.com"
+                            autocomplete="email"
+                            required
+                            aria-describedby="error-email"
+                        >
+                        <p id="error-email" class="form-error" aria-live="polite"></p>
+                    </div>
+                    <div class="form-field" id="field-senha">
+                        <label for="input-senha" class="form-label">Senha</label>
+                        <input
+                            type="password"
+                            id="input-senha"
+                            class="form-input"
+                            placeholder="••••••••"
+                            autocomplete="current-password"
+                            required
+                            aria-describedby="error-senha"
+                        >
+                        <p id="error-senha" class="form-error" aria-live="polite"></p>
+                    </div>
+                    <button type="submit" class="login-btn">Entrar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-content">
+            <p>Exercício de Programação Web I - Questão 06</p>
+            <div class="footer-links">
+                <a href="../../../../index.html" class="footer-link">Hub Principal</a>
+                <a href="../../../perfil.html" class="footer-link">Prog. Web I</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/pg6.js"></script>
+    <script>
+        // Mobile nav toggle
+        const navToggle = document.querySelector('.nav-toggle');
+        const navPanel = document.querySelector('.nav-panel');
+
+        if (navToggle && navPanel) {
+            navToggle.addEventListener('click', () => {
+                const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+                navToggle.setAttribute('aria-expanded', !expanded);
+                navPanel.classList.toggle('open');
+            });
+
+            navPanel.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navPanel.classList.remove('open');
+                });
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && navPanel.classList.contains('open')) {
+                    navToggle.setAttribute('aria-expanded', 'false');
+                    navPanel.classList.remove('open');
+                    navToggle.focus();
+                }
+            });
+        }
+    </script>
+</body>
+</html>
