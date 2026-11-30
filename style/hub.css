@@ -73,10 +73,10 @@
 /* ASCII Campfire Container */
 .hero-campfire {
     position: absolute;
-    top: 50%;
+    top: 55%;
     right: 5%;
     transform: translateY(-50%);
-    width: min(35vw, 450px);
+    width: min(35vw, 650px);
     aspect-ratio: 1 / 1;
     pointer-events: none;
     z-index: 1;

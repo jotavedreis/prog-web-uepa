@@ -54,6 +54,7 @@ main {
 
 /* Article cards - using shared .content-block */
 .artigo {
+    font: inherit;
     /* Inherits from .content-block in components.css */
 }
 
